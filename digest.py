@@ -1,6 +1,6 @@
 """
 daily-digest — 2-3 storie curate per persona, stile Breaking Italy.
-Provider: Gemini 2.5 Flash (free tier) con Google Search.
+Provider: Gemini 3.5 Flash-Lite con Google Search (grounding: serve tier a pagamento da nov 2026).
 """
 
 import os
@@ -137,7 +137,7 @@ def fetch_with_gemini(profile: dict, today: str, recent: list | None = None,
 
     client = genai.Client(api_key=GEMINI_API_KEY)
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=build_prompt(profile, today, recent, recent_topics),
         config=types.GenerateContentConfig(
             tools=[types.Tool(google_search=types.GoogleSearch())],

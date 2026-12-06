@@ -143,7 +143,9 @@ RSS_RULES = (
     "e lascia \"url\" vuoto: lo compila il sistema. "
     "Nei testi riporta solo i fatti presenti nel titolo e nell'estratto del candidato; "
     "il contesto storico e strutturale può venire dalle tue conoscenze generali, "
-    "ma non inventare numeri, date, citazioni o dettagli che il candidato non contiene.\n\n"
+    "ma non inventare numeri, date, citazioni o dettagli che il candidato non contiene. "
+    "Ogni oggetto in \"stories\" e in \"also_noting\" DEVE avere il campo \"id\", per esempio: "
+    "{\"id\": 12, \"topic\": \"Colombia\", \"title\": \"...\", \"body\": \"...\", \"source\": \"...\", \"url\": \"\"}.\n\n"
     "NOTIZIE CANDIDATE:\n"
 )
 
@@ -167,6 +169,7 @@ def fetch_with_gemini(profile: dict, today: str, recent: list | None = None,
         config=types.GenerateContentConfig(temperature=0.3),
     )
     stories, also_noting = parse_response(response.text or "")
+    print(f"  modello: {len(stories)} storie, {len(also_noting)} menzioni")
     return news.attach_links(stories, cands), news.attach_links(also_noting, cands)
 
 

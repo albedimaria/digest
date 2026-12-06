@@ -118,14 +118,30 @@ def format_candidates(cands: list[dict]) -> str:
     return "\n".join(lines)
 
 
-def attach_links(items: list, cands: list[dict]) -> list:
-    """Sostituisce url/source con quelli del candidato scelto (campo "id"); scarta id non validi."""
+def _match(it: dict, cands: list[dict]) -> dict | None:
+    """Candidato per id; se manca o non vale, il candidato col titolo più simile (≥ 0.5)."""
+    import difflib
     by_id = {c["id"]: c for c in cands}
+    try:
+        return by_id[int(str(it.get("id")).strip("[] "))]
+    except (TypeError, ValueError, KeyError):
+        pass
+    title = (it.get("title") or "").lower()
+    best, score = None, 0.0
+    for c in cands:
+        r = difflib.SequenceMatcher(None, title, c["title"].lower()).ratio()
+        if r > score:
+            best, score = c, r
+    return best if score >= 0.5 else None
+
+
+def attach_links(items: list, cands: list[dict]) -> list:
+    """Mette url/source del candidato scelto; scarta le voci che non corrispondono a nessun candidato."""
     out = []
     for it in items:
-        try:
-            c = by_id[int(it.get("id"))]
-        except (TypeError, ValueError, KeyError):
+        c = _match(it, cands)
+        if not c:
+            print(f"  ⚠ scartata (nessun candidato): {it.get('title', '')[:80]}")
             continue
         it["url"] = c["url"]
         it["source"] = c["source"] or it.get("source", "")

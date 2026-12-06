@@ -1,6 +1,6 @@
 """
 daily-digest — 2-3 storie curate per persona, stile Breaking Italy.
-Provider: Gemini 3.5 Flash-Lite con Google Search (grounding: serve tier a pagamento da nov 2026).
+Notizie: feed RSS gratuiti (news.py). Scelta e testi: Gemini Flash-Lite free tier, senza web.
 """
 
 import os
@@ -11,6 +11,7 @@ from datetime import date
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 
+import news
 import store
 from config import PROMPT_TEMPLATE
 
@@ -128,24 +129,45 @@ def build_prompt(profile: dict, today: str, recent: list | None = None,
     return prompt
 
 
-# ── Gemini ────────────────────────────────────────────────────────────────────
+# ── Gemini + RSS ──────────────────────────────────────────────────────────────
+# Il grounding Google Search non è più nel free tier (nov 2026): le notizie
+# arrivano dai feed RSS (news.py) e Gemini, senza web, sceglie e scrive.
+
+MODELS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.6-flash"]
+
+RSS_RULES = (
+    "\n\nFONTI (PRIORITARIO: sostituisce le istruzioni sulla ricerca web e sugli URL). "
+    "Non hai accesso al web. Qui sotto trovi le notizie candidate raccolte oggi dai feed, "
+    "ognuna con un id tra parentesi quadre. Scegli SOLO tra queste. "
+    "Per ogni storia e ogni menzione rapida aggiungi il campo \"id\" (numero intero) del candidato "
+    "e lascia \"url\" vuoto: lo compila il sistema. "
+    "Nei testi riporta solo i fatti presenti nel titolo e nell'estratto del candidato; "
+    "il contesto storico e strutturale può venire dalle tue conoscenze generali, "
+    "ma non inventare numeri, date, citazioni o dettagli che il candidato non contiene.\n\n"
+    "NOTIZIE CANDIDATE:\n"
+)
 
 def fetch_with_gemini(profile: dict, today: str, recent: list | None = None,
-                      recent_topics: list | None = None) -> tuple[list, list]:
+                      recent_topics: list | None = None, model: str = MODELS[0]) -> tuple[list, list]:
     from google import genai
     from google.genai import types
 
+    _, _, mode = profile_settings(profile)
+    cands = news.collect(profile, days=7 if mode == "recap" else 2)
+    if not cands:
+        raise RuntimeError("nessuna notizia dai feed RSS")
+    print(f"  {len(cands)} candidati RSS → {model}")
+
+    prompt = (build_prompt(profile, today, recent, recent_topics)
+              + RSS_RULES + news.format_candidates(cands))
     client = genai.Client(api_key=GEMINI_API_KEY)
     response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
-        contents=build_prompt(profile, today, recent, recent_topics),
-        config=types.GenerateContentConfig(
-            tools=[types.Tool(google_search=types.GoogleSearch())],
-            temperature=0.3,
-        ),
+        model=model,
+        contents=prompt,
+        config=types.GenerateContentConfig(temperature=0.3),
     )
-
-    return parse_response(response.text)
+    stories, also_noting = parse_response(response.text or "")
+    return news.attach_links(stories, cands), news.attach_links(also_noting, cands)
 
 
 # ── Fetch ─────────────────────────────────────────────────────────────────────
@@ -158,27 +180,21 @@ def fetch_digest(profile: dict, today: str, recent: list | None = None,
         raise RuntimeError("GEMINI_API_KEY non impostato")
 
     last_err = None
-    for attempt in range(4):  # 0 = initial, 1-3 = retries
-        if attempt > 0:
-            print(f"  Retry {attempt}/3…")
-            time.sleep(10)
-        try:
-            if attempt == 0:
-                print("  Trying Gemini…")
-            stories, also_noting = fetch_with_gemini(profile, today, recent, recent_topics)
-            return stories, also_noting, "Gemini"
-        except Exception as e:
-            last_err = e
-            err = str(e)
-            if any(k in err for k in ("503", "UNAVAILABLE")) and attempt < 3:
-                continue
-            if any(k in err for k in ("429", "RESOURCE_EXHAUSTED", "quota")):
-                print(f"  ⚠ GEMINI QUOTA ESAURITA: {err}")
-            elif any(k in err for k in ("503", "UNAVAILABLE")):
-                print(f"  ⚠ GEMINI UNAVAILABLE dopo 3 tentativi: {err}")
-            else:
-                print(f"  ⚠ GEMINI ERROR: {err}")
-            break
+    for model in MODELS:
+        for attempt in range(3):
+            if attempt > 0:
+                print(f"  Retry {attempt}/2 su {model}…")
+                time.sleep(10)
+            try:
+                stories, also_noting = fetch_with_gemini(profile, today, recent, recent_topics, model)
+                return stories, also_noting, f"{model} + RSS"
+            except Exception as e:
+                last_err = e
+                err = str(e)
+                print(f"  ⚠ {model}: {err[:200]}")
+                if any(k in err for k in ("503", "UNAVAILABLE")):
+                    continue          # sovraccarico: riprova
+                break                 # altro errore (quota, 404, JSON): prossimo modello
 
     raise RuntimeError(f"Gemini non disponibile: {last_err}")
 

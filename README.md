@@ -1,11 +1,11 @@
 # Daily Digest
 
-A personalized daily newsletter curated by Gemini 2.5 Flash with native Google Search. Every morning it sends 2-3 hand-picked stories per profile, Breaking Italy style: real news of the day opened into broader analysis.
+A personalized daily newsletter: news from free RSS feeds (Google News RSS, Hacker News), picked and written up by Gemini Flash-Lite on the free tier (no paid Google Search grounding). Every morning it sends 2-3 hand-picked stories per profile, Breaking Italy style: real news of the day opened into broader analysis.
 
 ## How it works
 
 1. GitHub Actions runs the script every day at 07:00 UTC (09:00 Italian time)
-2. Gemini searches for today's news on each profile's topics of interest
+2. `news.py` collects today's candidates from each profile's `sources` (RSS feeds / Google News queries); Gemini picks among them, and links always come from the feed
 3. It picks the 2-3 most relevant stories and writes a journalistic piece for each
 4. Sends an HTML email to each recipient via Gmail
 

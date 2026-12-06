@@ -11,7 +11,53 @@
     "weekly_day": 0,
     "num_stories": 2,
     "depth": "standard",
-    "mode": "full"
+    "mode": "full",
+    "sources": [
+      {
+        "topic": "AI & dev tools",
+        "feed": "https://hnrss.org/frontpage?points=200"
+      },
+      {
+        "topic": "AI & dev tools",
+        "q": "AI model launch OR AI agents",
+        "lang": "en"
+      },
+      {
+        "topic": "Audio AI",
+        "q": "AI music OR audio AI model OR music tech",
+        "lang": "en"
+      },
+      {
+        "topic": "Colombia",
+        "q": "Colombia cultura OR música OR economía OR sociedad",
+        "lang": "es-CO"
+      },
+      {
+        "topic": "Letteratura",
+        "q": "literatura latinoamericana OR novela OR premio literario",
+        "lang": "es"
+      },
+      {
+        "topic": "Crescita personale",
+        "q": "personal development OR psychology study",
+        "lang": "en"
+      },
+      {
+        "topic": "Brujería",
+        "q": "brujería OR curanderos OR hechicería México",
+        "lang": "es-MX"
+      },
+      {
+        "topic": "Design & UX",
+        "q": "UX design OR product design OR design tool",
+        "lang": "en"
+      },
+      {
+        "topic": "Startup audio/AI",
+        "q": "audio AI startup OR music AI startup launch",
+        "lang": "en"
+      }
+    ]
   },
   {
     "name": "Laura",

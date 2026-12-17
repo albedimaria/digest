@@ -1,18 +1,6 @@
 {
   "Alberto": [
     {
-      "date": "2026-12-09",
-      "title": "Google integra i modelli di OpenAI e Anthropic nel suo agent enterprise Gemini",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRYms2MVV1dGdxMmNpV2dGa3lQZXlPSXVFV055WURTUjVJeXlUR3hIdEp1VktsQklpRjZWeFpBYUtjVkUyUFdwRDhkVVVXZzdJTDdFMWp5WGJIeElpMGEwaFo0cy1UNFE1T1lmazhtTVZ5RTBlOHFUSw?oc=5",
-      "topic": "AI & dev tools"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Eduardo Lago vince la ventesima edizione del Premio Málaga de Novela",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3Q3enRCZTAzM0c5NVZVSHhtYTRGQ3hpYkw0WmhSV0wzMnQwcTM3emgyR1VMUERoTTJkQ3VFdWwwMTRLQ0lFSlpkYVhWT19nZS1ZQjgzVzlONGtQcTZZbVJSV2lKS1hINmQ1aDREbmVPbW8xRnEyc192MmZKU1FiQy1UWHdaWndjUlRnOHpuTmNQUlV6Vlhr0gGrAUFVX3lxTE4wU0I2ZUxacE5tRl9INUdReHdpTlpxRzlpWlBGaWhtczkzN2VjenVBb2M5VHJXQ3l1X2tGSkFCa2cxWHAySl9zbUJLTFNCR0N1bzlIc1NMVUlISDI3emRZZG56NVFuVVcwclNMTjBJbWJlSGw1SzBFdThWUWpZQ1dzLVZFYW9Ka1VCTXJjQ3Bxa3VxSXpyeEJoNjlHVXg5VnY4Q0hFaUV4b0hjUQ?oc=5",
-      "topic": "Letteratura"
-    },
-    {
       "date": "2026-12-10",
       "title": "Spotify taglia il 5% della forza lavoro mentre lo streaming musicale si trasforma con l'IA",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVmNtcVd6bEpNLUczNU1XaW5SVW4wWnJsQzVmM3lVN0o2MmZaWEZ1TFRUeml2RExLQ2pCMUlCSzhSSmxOODlSSjdEczZZNmZDTHFzOHFPOTgweEN4TlVSTEdES2hUUWQyUDBQUnJrSGpVRndvT3hrWUVkVmdmSTlXOUFqSmhaWjQxdE94N1B2VjdleGlGaEpCN1lXNzJoUXZXV1E?oc=5",
@@ -94,6 +82,18 @@
       "date": "2026-12-16",
       "title": "Il Festival Petronio Álvarez celebra trent'anni di cultura del Pacifico",
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdVpvZXF2YnUxZEhEUmhuR2V6cHg5VXZTZ2pqVlFxRUNMTmRRUGR4d1NybkdCODdHX0FXNXJmNnlvbVh4bzNCT3UteTBFb2pEWlY1NTVvZmF3dVU5NW9LUVdHY2dyZkFGc0VNckJid0I3U19sek5vZUpIMmROY3JvU2dVVzlJN0I3VHM5TnZZMThQeWxPajl2VG1pbXd5VnpfMGtOZ1RYaUJLUHhwOE5TZkg3Sjl4Z093eWhxaElCNzhWSktHYzhrdlF2WVc0V0xlMkhsVGc2Wk5QSW56RHhSeVI1cENnakdVdzdhTi1TRFUtWWxSeFRvSVp4bjU5VTMxaWJ6SmZNQUM3TjdDUDdjb3Jsb1B2d9IBlgJBVV95cUxOMGNWdHZxclMzcl9ITThGMEx6ZjFfTE9KdDV5ZERWaWk2TGpqelM0Y0UwRkhTWHlpaDZIb05SYmxKRW9uSjVOeHg1M09KSWVZN3hPWWdaWXlpOTgzZUYwdldRRkt5MW93M3BMU3BjOUwyUmJnTVJXV05hMldoQjBubjhrRG5CV1l0NC1vMVUzTmZIWXBBenctYnlDUkdkQ1Z3ZVBGUFU5VDRuSDQzY2UtRHpfcUJCN3M4SG5WYkViN1Myc0poUE5ua2xrRUxRZEU1WEFfZllBVy05cHpYa3hDcFZWbDZyTUJlU0FEWHVYdFZTcFhhU0xNZEV0bzIyenhZdlljYWk2dGN5Q25pbWNwUFNCWUIzZw?oc=5",
+      "topic": "Colombia"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Un sistema operativo open-source eseguito interamente all'interno di una GPU Nvidia",
+      "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPcjFlZ0Z5bWhJSmpJMGNkSnhBQm9PRjlzSzUtdEpiX3NOc1RHM014UkttSXFOcVdWbVpjYlowdlVpUDVJcHlraTBPV0Z1empVN0pyWjdZR1lDWi1HTUVFM2tvR3h0ai1Xc3J4SlBRN2VxT041TFgxU2dWeEQ0X3R4MjNsWTBfNGxYU0VQdzZDWFExZ3d4cGpnRjJ1ZG5EMnlDT2tfcWpaNmhfeWRkdkJUNzZvNm8yaEd5MDlJNkNXUUhWeE5OM21Qb1JkVlN2WmFDWllfRXVLeGxVTzdWbnZQbldYX2lCMFB1Z0FVd3hCY0JraWJkYkZZZTVmM0VXZnp6cGU1U2xpdWQ3U2FfeEcwbTlXQnZoZkFIQnAzU0p6ZTJMX3VEbnpXV2RqOWQ4M01ZU2w5NHoyRWpneFhuRnRGRHVYZUcwV2RwcVJfamI0aU9EZXFuUGctYTAxZmphVlVzZmduT09XbGQ?oc=5",
+      "topic": "AI & dev tools"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Stati Uniti e Colombia siglano un accordo per eliminare i dazi sulle esportazioni chiave",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZ3VPRVkwSl9PVkM0VXBmSTIxanN2QnVFTHJSVXJJS0Q2ZHBfN3kzT0VIUDYycUZVanozM09UVVJacmtUQnNhNUlHWVFPMzRPTi1WM1JDWFJRN0dMYkJ1QzhSU0VWeWZrc1QyeE5wd0NHaUtpSmpqek8xbGpNaEFZYUg0R1RuUUdjSUpoU2JSdXluXzkzRGRMMW15cWExMXdnTGFYZlMtSG5tZkFYZkQ5MFVuVkVkZXFXYjNtOE93aDViR1QxWE5EdWNlaTFVTEJoT1ltekVaZHZDek1rQTk2U2RVVDlZSlpLMndJQnZB?oc=5",
       "topic": "Colombia"
     }
   ],

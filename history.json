@@ -1,18 +1,6 @@
 {
   "Alberto": [
     {
-      "date": "2026-12-12",
-      "title": "Marcos Giralt Torrente vince il XXI Premio Dulce Chacón con 'Los ilusionistas'",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTXNtTXRINHo5SmQwSFNBeVdBWW9iWEZCeUJ5aHg5dm9PbS1zdUtqbE5ZUW90STE3S3FNSjRXRzI2RVRtSEFkdEhTMGZHVDZ4UzNXVEg0VFh3MWhZNWZ1dUhKY1VldTlJdkRCNmdrXzlqMXpsWFd0eWVvRjVOVGZORmVEV3UxY01ITW1HRkVlSXg5N2R2UWxYV2tOYzZtcU10a0hNdmdZN3hGbzZyNkQ3Mm9ramM5R1FQSFdMZVZJblRJdVN5bkNna24wcGNla01wYlhoUUVGS1Z0bjJ3NTBhR1Rzd21TU2VCelhPZGtkaHFMUQ?oc=5",
-      "topic": "Letteratura"
-    },
-    {
-      "date": "2026-12-12",
-      "title": "Koyal raccoglie 3,5 milioni di dollari per trasformare l'audio in filmati AI",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU3RTZWVSSldnTHRfNzFfX054TWNCNS12TXJ4NDVQS0FjM2NjbXhVNUZDdFlTU1l0TEV2SGhtQmFYOFlDNDB0MVc5aTVQSUFpSjYxcXAtbFZLc1lEekVCVGlyVWNqZ0JNYTd5aWYyZzZIbEFBVHVVcXBzRF9TdFY0NWN0SVNVUQ?oc=5",
-      "topic": "Startup audio/AI"
-    },
-    {
       "date": "2026-12-13",
       "title": "Nvidia lancia Nanolize per ricostruire il codice con gli agenti IA",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLVVYMmdZc01JQkFsSXdmYmdLMzBsUFJpY0ctSk1oTVJ5WERwSHZJakc2bVY5emh0MzY5b0JYYVBjNnphMzhGX0RvZThaUlFCVTVOUTJOenNfenVvSFhJcGg3d3ZVay1nRDJWdmRPc2hOejlVNV9aQzdMaEkweFVlR2tkUy1Ndmtna1RfRTdGdWZ6Z09ZZ3E4R0tLc0hnODQ?oc=5",
@@ -95,6 +83,18 @@
       "title": "Rallenta la crescita dell'economia colombiana a ottobre",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUczZnFrRGx0TWQ1VG1wS0FiZi1iSXVKS1VmSXdkT0xaSER0VW9DcXh6VHlDZGxwTV9paUlIVDdvQTVIUEhKM293eTJjZ29zX2RqRkoxVXd5WlZYQW1JaEtyMnQ4OE5sdExqLUJoM1h6NnRvVzY3a0tyZjJ2Vzg4elVCZUwwNEtJaDBUaWdwakUxZ3g5MjBIUTFLcF90UHdnVVk5Q2xCbnRtY1B1ckHSAcgBQVVfeXFMTlUtRE9HR3hXcmFydUhtX2o0Z2FSamFoa2FkYWhmVGxGREhZcEFMYTItS1B3aGhBdmF2YU91SF9OUE9qT01pN0RBWUduN3ktRm1TczFvbU1TWE9hODV6YW1OSm9iTGRBTmY3a1I3dGFqcnNtV2JjdFB0UUJvU25JbkVkdDh6Z3oyYWc1aUpMVUk5Ym9IaktoVndUNmx3UWhMX0t5bWxZN193eU9wY1dQV1lUcFRfeXFRRTFzVEk5bC14SnFGSmJ1cDQ?oc=5",
       "topic": "Colombia"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Ex dipendenti denunciano: OpenAI e Anthropic hanno messo la vittoria davanti alla sicurezza",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+      "topic": "AI & dev tools"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "RMIT lancia Sans AI, il font anti-scraping che combatte la copia automatizzata",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOclRLOFdfTlJBNXd4WnFfVDZ3X05ObUdUamNyRDYycDlRTXREYWlXRnJlYjIzemU4UVp2VmlUemNpUEdzRXdBNWNaWllXQ3p5LWJmRUhYY3gyOWtxZ1hla3dOMHZvNHlEd21kUkdpYzhuaWE5UDd4Tlp5ck5YMVhGZ3duZm5KWFhkRlRZ?oc=5",
+      "topic": "Design & UX"
     }
   ],
   "Laura": [

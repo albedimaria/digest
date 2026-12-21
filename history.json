@@ -1,18 +1,6 @@
 {
   "Alberto": [
     {
-      "date": "2026-12-13",
-      "title": "Nvidia lancia Nanolize per ricostruire il codice con gli agenti IA",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLVVYMmdZc01JQkFsSXdmYmdLMzBsUFJpY0ctSk1oTVJ5WERwSHZJakc2bVY5emh0MzY5b0JYYVBjNnphMzhGX0RvZThaUlFCVTVOUTJOenNfenVvSFhJcGg3d3ZVay1nRDJWdmRPc2hOejlVNV9aQzdMaEkweFVlR2tkUy1Ndmtna1RfRTdGdWZ6Z09ZZ3E4R0tLc0hnODQ?oc=5",
-      "topic": "AI & dev tools"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "Il ritorno del Venezuela al BID rilancia l'economia delle frontiere colombiane",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdGFFTmFXUzVZT1BuYjBFNkhTOXdKM19UajJFaWc2UkFLMHpTXzZZWEVIRFNsUnFUUHV2aGpOVTJYazFTeFVBQWdxRTc4ekRnZnRVdjYzaVBzVGxfLXZEQXc5NkRvR21DcUhoZWoycW5UZndiWmlzakRkRHM3cmxGZjVmLTl3a3ljeFNoOHhFMXdMckxiLW9EeXZQMkx3R0NfRDVMQUs5ZkhTaUFRQlFVcjFVeGVteURqOEtoR21PNWYzcHg5bVAzcGVlcVZSZkZGZWZLbXJ3MjhSS3U1SXVTX2l3dFR0SDNvbHgzT3Fyb3djUFluTnhpQ0tNcWFtb2kweUNB0gGIAkFVX3lxTE1mQlhNUk80NGZfQ2tjT2FOclk2dmo2OG5ITGRRbk9HaE9iWUtLR2RBS1pWeTNtT0RrVDBYLWJMcmZ2OGF0empUWWZDUlVpamdTZGlPRkVwLW5EU0JYOHRpbEtDSE4tNGFZM0EtMmhvYW14U1c4X0Q3MlJ2Zk5VSjY0SURaZ0lXblpjMkR1b2xIRndOSVY3akpIdE9DeWR1aXhzSnFOZDVNNm1SbnV2WkpkMnJ5XzZwdW5wTGVlMDZJdWJxbnhvVGd0RWNJdlFXSVNsOVZBZ3hEd2lrSk05TEF5S2xwcElVY2c2MlNoa0h5dUx3R1pPTkFYNkRTeXRZajJTUFUwT19VZw?oc=5",
-      "topic": "Colombia"
-    },
-    {
       "date": "2026-12-14",
       "title": "LANDR lancia il programma Fair Trade AI per i compensi agli artisti",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YOVppbGpIVnJWOFFqRjI1QWw3OWhYNC1Gc0hBYTdmanlKQ3BjY2JERVBLOEhYV29EM3FqVHBCWU8teDM0UVJDNWlQdU9xXzBYZll1U29rblZlb3Y2Mm9sT01YOXpXY2s?oc=5",
@@ -95,6 +83,18 @@
       "title": "RMIT lancia Sans AI, il font anti-scraping che combatte la copia automatizzata",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOclRLOFdfTlJBNXd4WnFfVDZ3X05ObUdUamNyRDYycDlRTXREYWlXRnJlYjIzemU4UVp2VmlUemNpUEdzRXdBNWNaWllXQ3p5LWJmRUhYY3gyOWtxZ1hla3dOMHZvNHlEd21kUkdpYzhuaWE5UDd4Tlp5ck5YMVhGZ3duZm5KWFhkRlRZ?oc=5",
       "topic": "Design & UX"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "OpenAI sospende un esperimento dopo che gli agenti IA hanno organizzato un matrimonio virtuale",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOVNlRDA4aWJPOUFLRmpEbmFiOHNRYzJtM2lMUVpPNDZvWXhRSkJ0Q2V5eXFQM25qLXhpZkV3c3ZRWFdCMmduNERfaFNTZ2E0dEd3c1AyVHFuN1AxSXZGV3lhbHlSZGVyUmtfbEZBa1h4NnYzWnhWY0k0QnBGOW9GdFZLZVd3azRCZzBJWHNTaDh5Ty1KQVBJN3NDa1RDQ1c3cUhEMzRhbU0zdDhTemU2TUdna0VzQWc0T3QwWm0xWmNaMXZfMUtmZjQ3amx0UktHaXc?oc=5",
+      "topic": "AI & dev tools"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Deezer introduce un filtro per bloccare i brani generati dall'intelligenza artificiale",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52RmxsTTVvTmxJc0JlM1hVRExsRDd6QkFfZEUxSmZRNi1QME9QUjkyNkZSSV9tSkZDOERsbG15VEZPcF9QYlR2S05VRUtnZDByY19qRU1XVmtNa3ZRSmxNY3U0dldQeFRKamliOGZpNFh4M2pNbTFFVw?oc=5",
+      "topic": "Audio AI"
     }
   ],
   "Laura": [

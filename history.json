@@ -1,18 +1,6 @@
 {
   "Alberto": [
     {
-      "date": "2026-12-21",
-      "title": "OpenAI sospende un esperimento dopo che gli agenti IA hanno organizzato un matrimonio virtuale",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOVNlRDA4aWJPOUFLRmpEbmFiOHNRYzJtM2lMUVpPNDZvWXhRSkJ0Q2V5eXFQM25qLXhpZkV3c3ZRWFdCMmduNERfaFNTZ2E0dEd3c1AyVHFuN1AxSXZGV3lhbHlSZGVyUmtfbEZBa1h4NnYzWnhWY0k0QnBGOW9GdFZLZVd3azRCZzBJWHNTaDh5Ty1KQVBJN3NDa1RDQ1c3cUhEMzRhbU0zdDhTemU2TUdna0VzQWc0T3QwWm0xWmNaMXZfMUtmZjQ3amx0UktHaXc?oc=5",
-      "topic": "AI & dev tools"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Deezer introduce un filtro per bloccare i brani generati dall'intelligenza artificiale",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52RmxsTTVvTmxJc0JlM1hVRExsRDd6QkFfZEUxSmZRNi1QME9QUjkyNkZSSV9tSkZDOERsbG15VEZPcF9QYlR2S05VRUtnZDByY19qRU1XVmtNa3ZRSmxNY3U0dldQeFRKamliOGZpNFh4M2pNbTFFVw?oc=5",
-      "topic": "Audio AI"
-    },
-    {
       "date": "2026-12-22",
       "title": "Il futuro incerto di 'Fragmentos', l'opera d'arte fatta con le armi delle FARC",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQktTbVBTcmU3ZDZ5SWJYcmpGVllhRUp4NUtueFZPdF93Sms1UlMxamRPWUNZVlZoeTlrM1VlY3Jua19OU3hlSW52aXo1cGVIc0cydHpIbkFwbk91TG9hNURGNTRiNGJUWXpoemFqQ050NGtNVUYxTXBtdVl1WkI3NnlFN2ZpNE1FT3M1bGh5MEFjLWtyZDFSXzdrSFB6bXdVeE1FUno3SHc?oc=5",
@@ -95,6 +83,18 @@
       "title": "Eduardo Mendoza vince il Premio Francisco Umbral 2026",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UMURYT05Zd2JDM0J5Z2swYlNVWHpaRU5fRWhESGthRHhMTmVRQmNuREU4QnJkSER5UU1XSzBta1BDQ0J1LU93OU03dFdoS1FtUDJvVms1SQ?oc=5",
       "topic": "Letteratura"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Verifiche nascoste su Claude Desktop",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "topic": "AI & dev tools"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "La Feria de Cali celebra il talento musicale con i maestri SAYCO",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObXpOTkV5Y1FRb0tYWm5WTkotWlVvMnRUUjFnWmw1bUM2WHFvWXZOcm00NnlvVUgzbTNPbzlZOHJSNE5ldFdqZFA4WmRkdHE4Ynl3cGJnS3l4WkNQTW9URWxlV3pnWDlVYjVQMnR1Ti1rWTNVUWhDWW1Uc2E4ZFROZjY3WHY1VU91N1pGZkYyanNmYXpkZVNVN0Fza0pxOVNqd2VIaFhzVm1KVHc4M1RsMUFVMkpmY2pSa2lZ?oc=5",
+      "topic": "Colombia"
     }
   ],
   "Laura": [

@@ -1,18 +1,6 @@
 {
   "Alberto": [
     {
-      "date": "2026-12-24",
-      "title": "La percezione della musica generata dall'intelligenza artificiale",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdUVmTDQyUV9uU1FZN05rZDVla04zNVA5c0VVX05lckE4cUlXMDU5TWNWSS1pTUU3X1ZrMzJIX3doOG1xMjZFeDJzaGhEMXA5ejNKUHlsTVpIMG9IRjctams5ZUlRQ0xULW5VSVZKTGhpbWFCVnlLblFkLWJLYkVpRGFOaEZySGtIVEJR?oc=5",
-      "topic": "Audio AI"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Miti e realtà della stregoneria nella Nuova Spagna",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMHZSZkxyNTBmT1JKdEFaX1JlTnZmaDJ6WFpWaHoyeW11OHJCR3BQeGotd3RRelpGaHZxSGh0Ymh0ZGdNaTZ1VkloU0RCcjhvVFV1XzQ4NG1VOE1NYjREXzVMOXhMV2k4c0NUZjhwTWVIanpyVER6ckFsLW1jSmswZkhZbmtKZXM3eS1fTzE1RGVZNHFmYkJlNHVzdWRVV3JONTdzUG56bXRsajR2UFRySXRIX191VndxS2praEdRZTNoTkItUnNWTw?oc=5",
-      "topic": "Brujería"
-    },
-    {
       "date": "2026-12-25",
       "title": "Colombia rimuove l'IVA del 19% sui biglietti dei concerti",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wRWxUT1NFWnl4c0FHb0cyVzNhNzVEWjU2VklYVmhvOGhEQ3NpWnEzT05kbkVOeGhIejNLYTdFZU1QSG5yQmtfQmd4azJtRV85LUVDLXhCY3lkTEpuSG1yS2Nzb1RTRkpRMFl0eEdtakQ0azdfMndWa0poOU8?oc=5",
@@ -95,6 +83,18 @@
       "title": "In Colombia cala la tassa di usura per il 2027",
       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOM3dpckVJWlp6REVBeWtqS0Z6RFNGNFp6Z1ZxTldrN0NrTGw1RmQtck15M2szSHUtcjBuWkJkc0hUNXZJVDduVzE4VlFOS3Fpd1VzVVRLRGViWEFLZDQ5Ylplc014ejQ1Mk9zSTBFVkhRbmJRbE1PNWptbmVqanVRaW9lbkJ3cmNLSWMxRWk2Yl9UaGVwWUp2YW9idkY2cldERW50R3BQZW1RSjRUcDRGdF9zZHJEQ2pLbUVYeUVTSUNJNi1EMnoxVmdZSGFRUFhfdFp2UjJ3VGJRVVg5RVFZeEtaQVd1d3hvVnpUMUV5eTRreDNINjFOZ2kyREZLZUUtN002VkRsRFpNV2x1QU93S24wZ0haVHFxN184Z1VjNGU0UTR3c25jckJGT0VLT21ERXfSAbcCQVVfeXFMTVllMEdrWU5FV3hDd0hzVGFneDhCSUJmV0ZOU2ExN0xZYWwyM0VQQnltLUJKeTNWVVc0enM4ejhmbE9XYmxMc2RjSENWaWJBNjZGdENnQXlTVmJiVlluZHZwNmVLdjJHVDM0dUVUWFFTWW9Yc0dXcVNsdllpU3hKRjFVVkdoNjNxejR4akNMWlk2MXBTYUFUUV9lTXktUmNIRHRBUUpMQjhnRUVDeWZnbUh6LVA0VnJUcFRkVUZlYWg2Rm8xWjlNLXZkS3BtY2xyVTdCempqdkI2VHVpTUpVUTZuU2Z0RlZaVnVwVDhrZjRBQnl0QUJtR0RsMXhnUy01SGZqUUpsNTNrQkxMaXJfZFBWS243UUUtemhCN1RSU0kwcnhSR012a005QlBodFl3LTJLVDF3bGs?oc=5",
       "topic": "Colombia"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "L'economia colombiana nel 2026 tra inflazione e disoccupazione",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWTRqalpBQl81QlFFYVFJQWdRS0s1Y2pWQ0cydkluOXZZTk0wTFZMVmlMdXJtLVRSc1c1S1JnMGJNSXowWTdwMVEyc05xazRqTEVYZ1lBNS10cThzaUlHbFJJZHczaVRWUnplWm1zVDJaR2hOMTNLd0c1Q1JhRGx3ZUtqOWpra3ZIcFB4c0VIcUpxRzJwMGE0Z0hqU01wM0FOYTJaalBNRWkzQldSZUlabnJtQlB5aTNNRlI0VWc2aWVTbkR0MGgwTzJ4NDhHME1qeEVBb200RVByVlFFbk5STk1mOE5pSnN5cDI3WTYxM3DSAYQCQVVfeXFMTWk4dGJ3TVdIOXlsa2ZrTWswLUVDU0x1OFR2SWFoMkQtZmNfUUxQWS04Z085QWdaNkpKb1d3Sm1fN1ZKdEJHclBBN1dER0QwZ05vdmJNaU0zR1psU2FUMmlVcGVBTlk3N2JwWTB1cXhLc2tQSVQzNHFHMjdHUEVXQ0JSSWJfV0ViVm5ncENQYUpoMmtPLUE4c0VrQ0JvcVRXWlNqS1h1QlZIU1pzcnpnYXl0QW9pRVRFS1BRNzVJSzM4czhEdHFmMy1mdnRTUlpGVTYtV3o5SmM5UklEX2dtQkVCM3d3NlhuVkI0dWo1SnhMeFNOQmNsXzlzVkZ2UDZhWEdFbUc?oc=5",
+      "topic": "Colombia"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "I consigli tradizionali sui buoni propositi di Capodanno non garantiscono risultati",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLXR2eHZqbWtsLUVoQXBZNkRaWmJwdUdLbXhjY0J4OVo1NXdrNEt2MVZra1RMMnFmb1M1a3owZ1dncXU5TUpXNnVWQnJwTEFwWldmVjh4MXp6S1Y1U3psWVdCRDI3VFdJVlN3TERaUldxY0RVTzVObW1WSDc5UmNKcXZTS3dxRUJJR09uRW9Dc3VpaWt4c25kYUVGbVk3el9Td1FsS244MzdDMjhldWVVUFZCanFXNXY4azUxWGhvY0ZNUVU?oc=5",
+      "topic": "Crescita personale"
     }
   ],
   "Laura": [
